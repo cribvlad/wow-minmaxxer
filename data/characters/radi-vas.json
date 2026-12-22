@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "url": "https://wow-classic-premium.com/en/forever/character/eu/radi/vas",
- "fetched": "2026-12-22T00:38:20Z",
+ "fetched": "2026-12-22T14:05:14Z",
  "fullName": "Radi Vas",
  "ruleset": "PvP",
  "checked": "2026-11-27T16:53:22+00:00",
@@ -224,7 +224,8 @@
   "Armor": "1,295",
   "Dodge": "4.17%",
   "Parry": "4.72%",
-  "Block": "4.72%"
+  "Block": "4.72%",
+  "Honorable kills": "368"
  },
  "talents": [
   {
