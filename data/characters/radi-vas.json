@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "url": "https://wow-classic-premium.com/en/forever/character/eu/radi/vas",
- "fetched": "2026-12-26T05:55:34Z",
+ "fetched": "2026-12-26T21:52:04Z",
  "fullName": "Radi Vas",
  "ruleset": "PvP",
  "checked": "2026-11-27T16:53:22+00:00",
@@ -821,6 +821,5 @@
     287014
    ]
   }
- ],
- "lastError": "2026-12-26T13:07:36Z: 503 Server Error: Service Unavailable for url: https://wow-classic-premium.com/en/forever/character/eu/radi/vas"
+ ]
 }
