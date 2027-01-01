@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "url": "https://wow-classic-premium.com/en/forever/character/eu/radi/vas",
- "fetched": "2027-01-01T06:57:46Z",
+ "fetched": "2027-01-01T19:53:42Z",
  "fullName": "Radi Vas",
  "ruleset": "PvP",
  "checked": "2026-11-27T16:53:22+00:00",
@@ -11,8 +11,9 @@
    "id": 275006,
    "name": "Krol'dok Warplate Helmet",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 46,
    "lines": [
+    "Item level 46 · WoWSims Forever",
     "398 Armor",
     "+19 Strength",
     "+10 Stamina",
@@ -24,8 +25,9 @@
    "id": 13088,
    "name": "Gazlowe's Charm",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 41,
    "lines": [
+    "Item level 41 · WoWSims Forever",
     "+4 Strength",
     "+11 Stamina",
     "+3 Spirit"
@@ -36,8 +38,9 @@
    "id": 287014,
    "name": "Krol'dok Warplate Pauldrons",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 46,
    "lines": [
+    "Item level 46 · WoWSims Forever",
     "368 Armor",
     "+14 Stamina",
     "+10 Hit",
@@ -49,8 +52,9 @@
    "id": 7474,
    "name": "Regal Cloak of the Whale",
    "q": 2,
-   "ilvl": null,
+   "ilvl": 40,
    "lines": [
+    "Item level 40 · WoWSims Forever",
     "26 Armor",
     "+6 Stamina",
     "+6 Spirit"
@@ -61,8 +65,9 @@
    "id": 1715,
    "name": "Polished Jazeraint Armor",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 44,
    "lines": [
+    "Item level 44 · WoWSims Forever",
     "270 Armor",
     "+9 Strength",
     "+10 Stamina",
@@ -75,8 +80,9 @@
    "id": 13199,
    "name": "Crushridge Bindings",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 41,
    "lines": [
+    "Item level 41 · WoWSims Forever",
     "113 Armor",
     "+5 Strength",
     "+11 Stamina",
@@ -88,8 +94,9 @@
    "id": 7938,
    "name": "Truesilver Gauntlets",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 45,
    "lines": [
+    "Item level 45 · WoWSims Forever",
     "300 Armor",
     "+16 Strength",
     "+7 Stamina"
@@ -100,8 +107,9 @@
    "id": 6742,
    "name": "Stonefist Girdle",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 36,
    "lines": [
+    "Item level 36 · WoWSims Forever",
     "134 Armor",
     "+6 Strength",
     "+5 Stamina",
@@ -113,8 +121,9 @@
    "id": 287013,
    "name": "Krol'dok Warplate Legplates",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 46,
    "lines": [
+    "Item level 46 · WoWSims Forever",
     "429 Armor",
     "+8 Strength",
     "+19 Stamina",
@@ -126,8 +135,9 @@
    "id": 273025,
    "name": "Raptorclaw Greaves",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 31,
    "lines": [
+    "Item level 31 · WoWSims Forever",
     "152 Armor",
     "+6 Intellect",
     "+7 Strength",
@@ -140,8 +150,9 @@
    "id": 13095,
    "name": "Assault Band",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 44,
    "lines": [
+    "Item level 44 · WoWSims Forever",
     "+7 Stamina",
     "+20 Attack Power",
     "+5 Spirit"
@@ -152,8 +163,9 @@
    "id": 275044,
    "name": "Bloodsport Band",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 45,
    "lines": [
+    "Item level 45 · WoWSims Forever",
     "+6 Stamina",
     "+22 Attack Power",
     "+5 Health Per 5 Sec."
@@ -164,8 +176,9 @@
    "id": 274444,
    "name": "Greater Insignia of the Horde",
    "q": 3,
-   "ilvl": null,
+   "ilvl": 1,
    "lines": [
+    "Item level 1 · WoWSims Forever",
     "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
    ]
   },
@@ -174,8 +187,9 @@
    "id": 276895,
    "name": "Transformative Cocoon",
    "q": 2,
-   "ilvl": null,
+   "ilvl": 30,
    "lines": [
+    "Item level 30 · WoWSims Forever",
     "Use: Absorb up to 260 to 300 damage and Stun yourself for 5 sec. When the Stun expires, gain 60% increased movement speed for 8 sec. (5 Min Cooldown)"
    ]
   },
@@ -184,8 +198,9 @@
    "id": 1982,
    "name": "Nightblade",
    "q": 4,
-   "ilvl": null,
+   "ilvl": 44,
    "lines": [
+    "Item level 44 · WoWSims Forever",
     "121 - 183 Damage",
     "Speed 3.50",
     "(43.4 damage per second)",
